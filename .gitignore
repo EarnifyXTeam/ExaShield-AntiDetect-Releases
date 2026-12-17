@@ -9,3 +9,4 @@ used_fingerprints.json
 apply_update.ps1
 *.log
 *.zip
+!ExaShield_v*_Release.zip
