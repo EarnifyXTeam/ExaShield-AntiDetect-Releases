@@ -1,0 +1,11 @@
+# Runtime data & local binaries (keep release repo clean)
+Profiles/
+Extensions/
+Browsers/
+Chromium/
+settings.json
+used_fingerprints.json
+*.exe.update
+apply_update.ps1
+*.log
+*.zip
