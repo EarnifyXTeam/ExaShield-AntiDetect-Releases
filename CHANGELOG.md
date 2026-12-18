@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.4.1 (2026-12-18)
+- **Website & User Portal Deep-Linking**: Integrated `https://exashield-portal.netlify.app` directly into the Activation Gate, Account & Plan Center, Header Menu, and EXA Studio with automatic PC Hardware Machine ID (`EXA-XXXX-...`) pre-fill.
+- **Cloud Plan Sync for All Email Domains**: Removed the `@gmail.com`-only restriction on cloud plan sync so any verified user email domain stays synchronized with Cloudflare D1.
+- **GitHub Auto-Updater Channel Fix**: Pointed default updater repository cleanly to `EarnifyXTeam/ExaShield-AntiDetect-Releases`.
+
 ## v1.4.0 (2026-12-18)
 - **Custom 3D ExaShield Branding**: Custom `.ico` / circular 3D logo across app window, installer, and dashboard.
 - **Zero-Sync Multi-OS Profile Table**: Dedicated `OS / FP` column, automatic **FB UID** detection, and clean bottom Promo / Ad Placement Banner slot.
